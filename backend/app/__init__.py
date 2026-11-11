@@ -1,0 +1,1 @@
+"""Farm Operations Advisor application."""
